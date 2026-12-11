@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Call Back First — a 3-minute AI scam drill for the whole family</title>
+<meta name="description" content="12 realistic AI-era scams (and a few real messages). Don't just spot the scam: choose what to DO. Made for parents and grandparents. Built for poidh bounty #1586.">
+<meta property="og:title" content="Call Back First — can you beat the AI scammers?">
+<meta property="og:description" content="A 3-minute scam drill for the whole family: voice clones, deepfake calls, fake bank calls and more. Built for poidh bounty #1586.">
+<meta property="og:image" content="https://inunanba.github.io/call-back-first/og/og.png">
+<meta property="og:url" content="https://inunanba.github.io/call-back-first/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://inunanba.github.io/call-back-first/og/og.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📞</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <section id="intro" class="screen active">
+    <div class="logo">📞↩️</div>
+    <h1>Call Back First</h1>
+    <p class="lead">AI can now copy a grandchild's voice, fake a boss on a video call and write a perfect bank text. This 3-minute drill teaches the one habit that beats all of them.</p>
+    <ul class="how">
+      <li><b>12 situations</b> on a pretend phone. Some are scams, some are real.</li>
+      <li>Don't just guess “scam or not”. <b>Choose what you would do.</b></li>
+      <li>After each one, see the warning signs and the safest move.</li>
+    </ul>
+    <button class="primary" id="start">Start the drill</button>
+    <button class="ghost" id="textsize" aria-pressed="false">A+ Bigger text</button>
+    <p class="tiny">Everything is simulated. No real links, no data collected, works offline once loaded.</p>
+  </section>
+
+  <section id="play" class="screen">
+    <div class="hud"><span id="round">1 / 12</span><div class="bar"><i id="barfill"></i></div><span id="pts">0 pts</span></div>
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="phonehead"><span id="papp"></span><span class="clock" id="pclock">9:41</span></div>
+      <div class="sender"><div class="avatar" id="pavatar">?</div><div><b id="pfrom"></b><small id="psub"></small></div></div>
+      <div class="pbody" id="pbody"></div>
+    </div>
+    <p class="ask">What do you do?</p>
+    <div id="choices"></div>
+  </section>
+
+  <section id="feedback" class="screen">
+    <div id="verdict" class="verdict"></div>
+    <div class="card"><h3 id="fbtitle"></h3><p id="fbwhy"></p></div>
+    <div class="card"><h3>🚩 Warning signs</h3><ul id="tells"></ul></div>
+    <div class="card good"><h3>✅ The safe move</h3><p id="move"></p></div>
+    <button class="primary" id="next">Next</button>
+  </section>
+
+  <section id="end" class="screen">
+    <p class="kicker">Your result</p>
+    <div class="score"><span id="final">0</span><small>/ 120</small></div>
+    <h2 id="rank"></h2>
+    <p id="rankline"></p>
+    <img id="shareimg" alt="Your score card" width="1200" height="630">
+    <div class="sharerow">
+      <button class="primary" id="share">Share my score</button>
+      <a class="btn" id="sharex" target="_blank" rel="noopener">Post on X</a>
+      <a class="btn" id="sharefc" target="_blank" rel="noopener">Cast on Farcaster</a>
+      <button class="btn" id="copy">Copy link</button>
+    </div>
+    <div class="card good habits">
+      <h3>The 3 habits that beat AI scams</h3>
+      <ol>
+        <li><b>Pause.</b> Urgency and secrecy are the scammer's main tools.</li>
+        <li><b>Call back first.</b> Hang up and contact the person or company on a number <i>you</i> already have.</li>
+        <li><b>Never send</b> money, gift cards, crypto or one-time codes because someone on the line asked.</li>
+      </ol>
+    </div>
+    <div class="card safeword">
+      <h3>🔑 Make a family safe word</h3>
+      <p>Pick a silly word only your family knows. If “a grandchild” ever calls in trouble asking for money, ask for the word. A cloned voice won't know it.</p>
+      <div class="wordgen"><span id="word">purple pancake</span><button class="btn" id="reroll">New idea</button></div>
+      <p class="tiny">Don't post your real word online. Agree on it face to face.</p>
+    </div>
+    <div id="review" class="card"><h3>Your answers</h3><ol id="reviewlist"></ol></div>
+    <button class="primary" id="again">Play again</button>
+  </section>
+</main>
+<footer>
+  Built for <a href="https://poidh.xyz/base/bounty/1586" target="_blank" rel="noopener">poidh bounty #1586 — Build the best AI scam detection game</a> ·
+  <a href="https://github.com/inunanba/call-back-first" target="_blank" rel="noopener">Open source (MIT)</a> ·
+  Scenarios are fictional, based on common patterns described by the <a href="https://www.npr.org/2023/03/22/1165448073/voice-clones-ai-scams-ftc" target="_blank" rel="noopener">FTC (reported by NPR)</a> and <a href="https://www.ic3.gov/PSA/2024/PSA241203" target="_blank" rel="noopener">FBI IC3</a>.
+</footer>
+<script src="scenarios.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
